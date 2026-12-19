@@ -11,6 +11,7 @@ description: Lên kế hoạch dạng plan.md trong thư mục đang làm cho m�
 
 - **Không xác minh lại lỗi.** Chép nguyên mô tả và gốc lỗi người dùng đưa. Chỉ đọc code đủ để biết sửa ở đâu (`file:dòng`).
 - **Đơn giản nhất, không overthinking.** Chỉ làm đúng việc được yêu cầu, chọn cách gọn nhất mà vẫn đúng. Không thêm bước, ca test hay xử lý cho trường hợp rất khó xảy ra.
+- **Mỗi bước ghi hướng làm và kết quả phải đạt**, không chép code mẫu.
 - **Phạm vi:** chỉ sửa lỗi được report / làm tính năng được yêu cầu. Lỗi có sẵn khác ghi vào "Ngoài phạm vi", không sửa. Luồng đang chạy đúng phải giữ nguyên.
 - **Viết plan xong thì dừng**, chờ duyệt. **Mỗi lần chỉ làm 1 bước**, xong thì dừng, chờ người dùng bảo làm tiếp.
 - Thiếu thông tin quyết định phạm vi thì hỏi (gom một lần), không đoán.
